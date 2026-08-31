@@ -53,7 +53,7 @@ export default function BarbershopPage() {
               Elevate Your <span className="text-yellow-500">Style</span>
             </h1>
             <p className="text-lg md:text-xl text-neutral-400 mb-10 max-w-2xl mx-auto font-light leading-relaxed">
-              Experience the pinnacle of men's grooming. Where traditional craftsmanship meets modern style in an atmosphere of pure relaxation.
+              Experience the pinnacle of men&apos;s grooming. Where traditional craftsmanship meets modern style in an atmosphere of pure relaxation.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a href="#booking" className="w-full sm:w-auto bg-yellow-500 hover:bg-yellow-400 text-neutral-950 px-8 py-4 rounded-sm font-bold transition-all uppercase tracking-wider">
